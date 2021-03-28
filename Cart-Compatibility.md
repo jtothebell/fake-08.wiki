@@ -8,7 +8,7 @@
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
-| Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work | [#27](../../issues/27) |
+| Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work | [#27](../issues/27) |
 
 ## Crashes
 | CartTitle | BBS Link | Problem Description | Issue Link |
