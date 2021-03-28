@@ -15,7 +15,7 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash entering dungeon | more investigation needed |
 | Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | no input. Needs mouse support | [#27](../issues/27) |
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly | needs more investigation |
-| PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [58](../issues/58) |
+| PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | [#58](../issues/58) |
 | Pinballvania | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | level doesn't generate, can't continue, screen flicker | needs more investigation |
 | Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficul to read dialogues- some problem with print? | [#59](../issues/59) |
