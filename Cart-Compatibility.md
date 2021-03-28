@@ -13,6 +13,8 @@
 | Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash entering dungeon | more investigation needed |
 | Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | no input. Needs mouse support | [#27](../issues/27) |
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly | needs more investigation |
+| PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | #58(../issues/58) |
+| PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | #58(../issues/58) |
 
 
 ## Crashes
