@@ -1,9 +1,9 @@
 ## returns to bios with lua error
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
-| 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | missing lua error | needs investigation |
-| SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | missing lua error | line 320, appears to be problem with `-=` compound operator |
-| Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | missing lua error | appears to be working as of v0.0.2.5 |
+| 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | line 39 seems to use `if ... do` instead of `if ... then` |  not created |
+| SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator. Probably need fix in z8lua. also needs mouse support ([#27](../issues/27)) | not created also [#27](../issues/27) |
+| Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | appears to be working as of v0.0.2.5 | N/A |
 
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
