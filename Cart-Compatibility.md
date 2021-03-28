@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 | 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | missing lua error | needs investigation |
 | SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | missing lua error | needs investigation |
-| Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | missing lua error | needs investigation |
+| Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | missing lua error | appears to be working as of v0.0.2.5 |
 
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
