@@ -20,6 +20,8 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Pinballvania | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | level doesn't generate, can't continue, screen flicker | needs more investigation |
 | Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficult to read dialogues- some problem with print? | [#59](../issues/59) |
 | Storming The Grandmothership | [BBS](https://www.lexaloffle.com/bbs/?pid=89237#p) | visual glitches in intro. no progress after | needs more investigation |
+| Sugar Rush | [BBS](https://www.lexaloffle.com/bbs/?pid=88978#p) | run fails immediately instead of starting outside | needs more investigation |
+| Super Contra Hot| [BBS](https://www.lexaloffle.com/bbs/?pid=69629#p) | screen glitches, can't start game | needs more investigation |
 
 
 ## Crashes
