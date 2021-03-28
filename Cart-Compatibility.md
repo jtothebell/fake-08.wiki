@@ -1,3 +1,5 @@
+WIP populating details from https://github.com/jtothebell/fake-08/issues/56
+
 ## returns to bios with lua error
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
@@ -16,6 +18,7 @@
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | #58(../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | #58(../issues/58) |
 | Pinballvania | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | level doesn't generate, can't continue, screen flicker | needs more investigation |
+| Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficul to read dialogues- some problem with print? | #59(../issues/59) |
 
 
 ## Crashes
