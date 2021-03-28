@@ -12,6 +12,8 @@
 | Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | N/A |
 | Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash entering dungeon | more investigation needed |
 | Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | no input. Needs mouse support | [#27](../issues/27) |
+| Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly | needs more investigation |
+
 
 ## Crashes
 | CartTitle | BBS Link | Problem Description | Issue Link |
