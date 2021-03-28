@@ -3,12 +3,13 @@
 | --- | --- | --- | --- |
 | 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | line 39 seems to use `if ... do` instead of `if ... then` |  not created |
 | SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator. Probably need fix in z8lua. also needs mouse support ([#27](../issues/27)) | not created also [#27](../issues/27) |
-| Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | appears to be working as of v0.0.2.5 | N/A |
+| Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | no lua- appears to be working as of v0.0.2.5 | N/A |
 
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
-| Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work | [#27](../issues/27) |
+| Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work. Needs mouse support | [#27](../issues/27) |
+| Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | N/A |
 
 ## Crashes
 | CartTitle | BBS Link | Problem Description | Issue Link |
