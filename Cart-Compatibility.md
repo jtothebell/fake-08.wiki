@@ -1,4 +1,4 @@
-WIP populating details from https://github.com/jtothebell/fake-08/issues/56
+This is not meant to be a comprehensive list of carts. It is a gathering place for listing carts that have reported issues with a brief description and link back to the issue which should describe the problem in more detail. Thanks to thipeto for creating issue [#56](https://github.com/jtothebell/fake-08/issues/56) with a nice breakdown of carts by issue that lead to the creating of this page.
 
 ## returns to bios with lua error
 | CartTitle | BBS Link | Problem Description | Issue Link |
