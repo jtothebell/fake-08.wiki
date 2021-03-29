@@ -23,6 +23,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Sugar Rush | [BBS](https://www.lexaloffle.com/bbs/?pid=88978#p) | run fails immediately instead of starting outside | needs more investigation |
 | Super Contra Hot | [BBS](https://www.lexaloffle.com/bbs/?pid=69629#p) | screen glitches, can't start game | needs more investigation |
 | Super PICO Runner Bros | [BBS](https://www.lexaloffle.com/bbs/?pid=30095#p) | black screen | needs more investigation |
+| The Invincible Run-Gun-Bot | [BBS](https://www.lexaloffle.com/bbs/?tid=30814) | should be 64x64 not 128x128. Needs rendering modes. Pause menu also doesn't work as expected | [#60](../issues/60) [#49](../issues/49) |
 | Tomato Worm | [BBS](https://www.lexaloffle.com/bbs/?pid=55292#p) | should be 64x64 not 128x128. Needs rendering modes | [#60](../issues/60) |
 
 
