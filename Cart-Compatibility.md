@@ -17,6 +17,7 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly | needs more investigation |
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | [#58](../issues/58) |
+| Picopolis | [BBS](https://www.lexaloffle.com/bbs/?pid=42185#p) | won't go past title screen (but not crashing anymore) | needs more investigation |
 | Pinballvania | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | level doesn't generate, can't continue, screen flicker | needs more investigation |
 | Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficult to read dialogues- some problem with print? | [#59](../issues/59) |
 | Storming The Grandmothership | [BBS](https://www.lexaloffle.com/bbs/?pid=89237#p) | visual glitches in intro. no progress after | needs more investigation |
