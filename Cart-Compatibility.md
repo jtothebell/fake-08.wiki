@@ -40,3 +40,4 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Lemmtris | [BBS](https://www.lexaloffle.com/bbs/?pid=11644#p) | needs `mapdraw` | will be fixed in next release |
 | Masters of the Universe | [BBS](https://www.lexaloffle.com/bbs/?pid=81037#p) | crashes  (Segfault) | needs more investigation |
 | PicoKart | [BBS](https://www.lexaloffle.com/bbs/?pid=17739#p) | appears to be working, unsure of problem | N/A |
+| Ramps | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | crashes  (Abort- error indexing nil value line 828) | needs more investigation |
