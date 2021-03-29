@@ -29,4 +29,5 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 ## Crashes
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
-| Across the River | [BBS](https://www.lexaloffle.com/bbs/?pid=10832#p) | ??? | needs investigation |
+| Across the River | [BBS](https://www.lexaloffle.com/bbs/?pid=10832#p) | needs `mapdraw` | will be fixed in next release |
+| Crowded Dungeon Crawler | [BBS](https://www.lexaloffle.com/bbs/?pid=82720#p) | crashes  (Segfault) | needs more investigation |
