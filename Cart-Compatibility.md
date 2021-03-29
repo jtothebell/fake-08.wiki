@@ -35,3 +35,5 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Demon Castle | [BBS](https://www.lexaloffle.com/bbs/?pid=66004#p) | crashes  (Segfault) | needs more investigation |
 | Gifts On Venus | [BBS](https://www.lexaloffle.com/bbs/?pid=60313#p) | crashes  (Segfault) | needs more investigation |
 | Grippy | [BBS](https://www.lexaloffle.com/bbs/?pid=86852#p) | crashes on start. ipairs needs to handle nil | will be fixed in next release |
+| Impossible Mission RT | [BBS](https://www.lexaloffle.com/bbs/?pid=88937#p) | crashes  (Segfault). may have to do with secret audio api | needs more investigation |
+| Lemmtris | [BBS](https://www.lexaloffle.com/bbs/?pid=11644#p) | needs `mapdraw` | will be fixed in next release |
