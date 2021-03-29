@@ -34,3 +34,4 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Delia Mute in Grave Grotto | [BBS](https://www.lexaloffle.com/bbs/?pid=11873#p) | hangs (possibly infinite loop?) | needs more investigation |
 | Demon Castle | [BBS](https://www.lexaloffle.com/bbs/?pid=66004#p) | crashes  (Segfault) | needs more investigation |
 | Gifts On Venus | [BBS](https://www.lexaloffle.com/bbs/?pid=60313#p) | crashes  (Segfault) | needs more investigation |
+| Grippy | [BBS](https://www.lexaloffle.com/bbs/?pid=86852#p) | crashes on start. ipairs needs to handle nil | will be fixed in next release |
