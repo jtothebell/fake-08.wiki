@@ -43,3 +43,5 @@ WIP populating details from https://github.com/jtothebell/fake-08/issues/56
 | Ramps | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | crashes  (Abort- error indexing nil value line 828) | needs more investigation |
 | Scrap Boy | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | Not crashing any more, but still has minor graphical issues | needs more investigation |
 | The Chamber Scrolls | [BBS](https://www.lexaloffle.com/bbs/?pid=33420#p) | crashes  (Abort- no zlib header found line 336) | needs more investigation |
+| The Stroll | [BBS](https://www.lexaloffle.com/bbs/?pid=15316#p) | Appears to be working now (used mapdraw) | will be fixed in next release |
+| Tower Noire | [BBS](https://www.lexaloffle.com/bbs/?pid=11028#p) | Appears to be working now (used mapdraw) | will be fixed in next release |
