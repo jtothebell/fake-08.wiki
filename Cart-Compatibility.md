@@ -38,7 +38,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Grippy | [BBS](https://www.lexaloffle.com/bbs/?pid=86852#p) | crashes on start. ipairs needs to handle nil | will be fixed in next release |
 | Impossible Mission RT | [BBS](https://www.lexaloffle.com/bbs/?pid=88937#p) | crashes  (Segfault). may have to do with secret audio api | needs more investigation |
 | Lemmtris | [BBS](https://www.lexaloffle.com/bbs/?pid=11644#p) | needs `mapdraw` | will be fixed in next release |
-| Masters of the Universe | [BBS](https://www.lexaloffle.com/bbs/?pid=81037#p) | crashes  (Segfault) | needs more investigation |
+| Masters of the Universe | [BBS](https://www.lexaloffle.com/bbs/?pid=81037#p) | crashes  (Segfault) - compression problem, but then other crash after title screen | needs more investigation |
 | PicoKart | [BBS](https://www.lexaloffle.com/bbs/?pid=17739#p) | appears to be working, unsure of problem | N/A |
 | Picopolis | [BBS](https://www.lexaloffle.com/bbs/?pid=42185#p) | won't go past title screen (but not crashing anymore)- caused by changing update loop at runtime | will be fixed in next release |
 | Ramps | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | crashes  (Abort- error indexing nil value line 828) | needs more investigation |
