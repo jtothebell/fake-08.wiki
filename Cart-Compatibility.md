@@ -32,7 +32,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | --- | --- | --- | --- |
 | Across the River | [BBS](https://www.lexaloffle.com/bbs/?pid=10832#p) | needs `mapdraw` | will be fixed in next release |
 | Crowded Dungeon Crawler | [BBS](https://www.lexaloffle.com/bbs/?pid=82720#p) | crashes  (Segfault) - crash in z8lua tonum call | fixed in next release |
-| Delia Mute in Grave Grotto | [BBS](https://www.lexaloffle.com/bbs/?pid=11873#p) | hangs (possibly infinite loop?) | needs more investigation |
+| Delia Mute in Grave Grotto | [BBS](https://www.lexaloffle.com/bbs/?pid=11873#p) | hangs - infinite loop calling run- should abort because general use memory is poked and that should not be reset | needs more investigation |
 | Demon Castle | [BBS](https://www.lexaloffle.com/bbs/?pid=66004#p) | crashes  (Segfault) | needs more investigation |
 | Gifts On Venus | [BBS](https://www.lexaloffle.com/bbs/?pid=60313#p) | crashes  (Segfault) crash in z8lua tonum call | fixed in next release |
 | Grippy | [BBS](https://www.lexaloffle.com/bbs/?pid=86852#p) | crashes on start. ipairs needs to handle nil | will be fixed in next release |
