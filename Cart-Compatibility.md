@@ -46,4 +46,5 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | The Chamber Scrolls | [BBS](https://www.lexaloffle.com/bbs/?pid=33420#p) | crashes  (Abort- no zlib header found line 336) | needs more investigation |
 | The Stroll | [BBS](https://www.lexaloffle.com/bbs/?pid=15316#p) | Appears to be working now (used mapdraw) | will be fixed in next release |
 | Tower Noire | [BBS](https://www.lexaloffle.com/bbs/?pid=11028#p) | Appears to be working now (used mapdraw) | will be fixed in next release |
-| Willo | [BBS](https://www.lexaloffle.com/bbs/?pid=83251#p) | crashes (abort - nil passed to split on line 243 | will be fixed in next release |
+| Willo | [BBS](https://www.lexaloffle.com/bbs/?pid=83251#p) | crashes (abort - nil passed to split on line 243) | will be fixed in next release |
+| PicoHot | [BBS](https://www.lexaloffle.com/bbs/?pid=74385) | freezes on Wii U. Seems to work on other platforms | needs more investigation |
