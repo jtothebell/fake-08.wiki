@@ -18,7 +18,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | [#58](../issues/58) |
 | Pinballvania | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | level doesn't generate, can't continue, screen flicker. caused by missing stat | fixed as of v0.0.2.6 |
-| Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficult to read dialogues- bugs with print color- fixed in next release | [#59](../issues/59) |
+| Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficult to read dialogues- bugs with print color- fixed in next release | fixed as of v0.0.2.6 |
 | Storming The Grandmothership | [BBS](https://www.lexaloffle.com/bbs/?pid=89237#p) | visual glitches in intro. no progress after. caused by infinite loop in oval draw | fixed as of v0.0.2.6 |
 | Sugar Rush | [BBS](https://www.lexaloffle.com/bbs/?pid=88978#p) | run fails immediately instead of starting outside. caused by no fps from stat | fixed as of v0.0.2.6 |
 | Super Contra Hot | [BBS](https://www.lexaloffle.com/bbs/?pid=69629#p) | screen glitches, can't start game. Caused by no fps from stat | fixed as of v0.0.2.6 |
