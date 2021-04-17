@@ -4,16 +4,16 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
 | 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | line 39 seems to use `if ... do` instead of `if ... then` |  not created |
-| SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator. Probably need fix in z8lua. also needs mouse support ([#27](../issues/27)) | not created also [#27](../issues/27) |
+| SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator. Probably need fix in z8lua. also needs mouse support ([#27](../issues/27)) | needs more investigation |
 | Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | no lua- appears to be working as of v0.0.2.5 | fixed as of v0.0.2.5 |
 
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
-| Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work. Needs mouse support | [#27](../issues/27) |
-| Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | N/A |
+| Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work. Needs mouse support | Fixed as of v0.0.2.7 |
+| Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | Fixed as of v0.0.2.5 |
 | Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash caused by negative len param to memset will be fixed in next release | [#60](../issues/60) |
-| Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | no input. Needs mouse support | [#27](../issues/27) |
+| Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | Freezes after title screen wipe | needs more investigation |
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly. caused by no frame rate from stat | fixed as of v0.0.2.6 |
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | [#58](../issues/58) |
@@ -33,17 +33,17 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Across the River | [BBS](https://www.lexaloffle.com/bbs/?pid=10832#p) | needs `mapdraw` | fixed as of v0.0.2.6 |
 | Crowded Dungeon Crawler | [BBS](https://www.lexaloffle.com/bbs/?pid=82720#p) | crashes  (Segfault) - crash in z8lua tonum call | fixed as of v0.0.2.6 |
 | Delia Mute in Grave Grotto | [BBS](https://www.lexaloffle.com/bbs/?pid=11873#p) | hangs - infinite loop calling run- should abort because general use memory is poked and that should not be reset | fixed as of v0.0.2.6 |
-| Demon Castle | [BBS](https://www.lexaloffle.com/bbs/?pid=66004#p) | crashes  (Segfault) - looks like a bug in decompression. converting to p8 text file in pico 8 allows it to run | needs more investigation |
+| Demon Castle | [BBS](https://www.lexaloffle.com/bbs/?pid=66004#p) | crashes  (Segfault) - looks like a bug in decompression. converting to p8 text file in pico 8 allows it to run | fixed as of v0.0.2.7 |
 | Gifts On Venus | [BBS](https://www.lexaloffle.com/bbs/?pid=60313#p) | crashes  (Segfault) - crash in z8lua tonum call | fixed as of v0.0.2.6 |
 | Grippy | [BBS](https://www.lexaloffle.com/bbs/?pid=86852#p) | crashes on start. ipairs needs to handle nil | fixed as of v0.0.2.6 |
 | Impossible Mission RT | [BBS](https://www.lexaloffle.com/bbs/?pid=88937#p) | crashes  (Segfault). may have to do with secret audio api | needs more investigation |
 | Lemmtris | [BBS](https://www.lexaloffle.com/bbs/?pid=11644#p) | needs `mapdraw` | fixed as of v0.0.2.6 |
-| Masters of the Universe | [BBS](https://www.lexaloffle.com/bbs/?pid=81037#p) | crashes  (Segfault) - compression problem, but then other crash after title screen | needs more investigation |
+| Masters of the Universe | [BBS](https://www.lexaloffle.com/bbs/?pid=81037#p) | crash and main visual issues fixed as of v0.0.2.7. Still has some minor transparency bugs | needs more investigation |
 | PicoKart | [BBS](https://www.lexaloffle.com/bbs/?pid=17739#p) | appears to be working, unsure of problem | fixed as of v0.0.2.6 |
 | Picopolis | [BBS](https://www.lexaloffle.com/bbs/?pid=42185#p) | won't go past title screen (but not crashing anymore)- caused by changing update loop at runtime | fixed as of v0.0.2.6 |
-| Ramps | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | crashes  (Abort- error indexing nil value line 828) | needs more investigation |
+| Ramps | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | crashes  (Abort- error indexing nil value line 828) | fixed as of v0.0.2.7 |
 | Scrap Boy | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | Not crashing any more, but still has minor graphical issues | needs more investigation |
-| The Chamber Scrolls | [BBS](https://www.lexaloffle.com/bbs/?pid=33420#p) | crashes  (Abort- no zlib header found line 336) | needs more investigation |
+| The Chamber Scrolls | [BBS](https://www.lexaloffle.com/bbs/?pid=33420#p) | crashes  (Abort- no zlib header found line 336) | fixed as of v0.0.2.7 |
 | The Stroll | [BBS](https://www.lexaloffle.com/bbs/?pid=15316#p) | Appears to be working now (used mapdraw) | fixed as of v0.0.2.6 |
 | Tower Noire | [BBS](https://www.lexaloffle.com/bbs/?pid=11028#p) | Appears to be working now (used mapdraw) | fixed as of v0.0.2.6 |
 | Willo | [BBS](https://www.lexaloffle.com/bbs/?pid=83251#p) | crashes (abort - nil passed to split on line 243) | fixed as of v0.0.2.6 |
