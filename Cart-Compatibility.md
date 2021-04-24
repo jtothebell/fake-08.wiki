@@ -13,7 +13,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work. Needs mouse support | Fixed as of v0.0.2.7 |
 | Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | Fixed as of v0.0.2.5 |
 | Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash caused by negative len param to memset will be fixed in next release | [#60](../issues/60) |
-| Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | Freezes after title screen wipe | needs more investigation |
+| Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | relies on load() to load parts of the game | [#58](../issues/58) |
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly. caused by no frame rate from stat | fixed as of v0.0.2.6 |
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | [#58](../issues/58) |
