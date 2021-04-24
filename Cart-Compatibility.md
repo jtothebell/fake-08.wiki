@@ -12,7 +12,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | --- | --- | --- | --- |
 | Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work. Needs mouse support | Fixed as of v0.0.2.7 |
 | Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | Fixed as of v0.0.2.5 |
-| Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash caused by negative len param to memset will be fixed in next release | [#60](../issues/60) |
+| Hyrda | [BBS](https://www.lexaloffle.com/bbs/?pid=19600#p) | half screen, perf on vita, crash caused by negative len param to memset will be fixed in next release | Fixed as of v0.0.2.8 |
 | Jack of Spades | [BBS](https://www.lexaloffle.com/bbs/?pid=65294) | relies on load() to load parts of the game | [#58](../issues/58) |
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly. caused by no frame rate from stat | fixed as of v0.0.2.6 |
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
@@ -23,8 +23,8 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Sugar Rush | [BBS](https://www.lexaloffle.com/bbs/?pid=88978#p) | run fails immediately instead of starting outside. caused by no fps from stat | fixed as of v0.0.2.6 |
 | Super Contra Hot | [BBS](https://www.lexaloffle.com/bbs/?pid=69629#p) | screen glitches, can't start game. Caused by no fps from stat | fixed as of v0.0.2.6 |
 | Super PICO Runner Bros | [BBS](https://www.lexaloffle.com/bbs/?pid=30095#p) | black screen- this doesn't actually work in latest pico 8. calls cartdata with no key, but I have worked around that | fixed as of v0.0.2.6 |
-| The Invincible Run-Gun-Bot | [BBS](https://www.lexaloffle.com/bbs/?tid=30814) | should be 64x64 not 128x128. Needs rendering modes. Pause menu also doesn't work as expected | [#60](../issues/60) [#49](../issues/49) |
-| Tomato Worm | [BBS](https://www.lexaloffle.com/bbs/?pid=55292#p) | should be 64x64 not 128x128. Needs rendering modes | [#60](../issues/60) |
+| The Invincible Run-Gun-Bot | [BBS](https://www.lexaloffle.com/bbs/?tid=30814) | should be 64x64 not 128x128. Needs rendering modes. Pause menu also doesn't work as expected | [#49](../issues/49) |
+| Tomato Worm | [BBS](https://www.lexaloffle.com/bbs/?pid=55292#p) | should be 64x64 not 128x128. Needs rendering modes | Fixed as of v0.0.2.8 |
 
 
 ## Crashes
