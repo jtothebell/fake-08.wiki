@@ -25,6 +25,8 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Super PICO Runner Bros | [BBS](https://www.lexaloffle.com/bbs/?pid=30095#p) | black screen- this doesn't actually work in latest pico 8. calls cartdata with no key, but I have worked around that | fixed as of v0.0.2.6 |
 | The Invincible Run-Gun-Bot | [BBS](https://www.lexaloffle.com/bbs/?tid=30814) | should be 64x64 not 128x128. Needs rendering modes. Pause menu also doesn't work as expected | [#49](../issues/49) |
 | Tomato Worm | [BBS](https://www.lexaloffle.com/bbs/?pid=55292#p) | should be 64x64 not 128x128. Needs rendering modes | Fixed as of v0.0.2.8 |
+| Virtua Racing | [itch.io](https://freds72.itch.io/virtua-racing) | Doesn't load tracks. possibly other issues after? | [#58](../issues/58) |
+| Poom | [itch.io](https://freds72.itch.io/poom) | Needs #include support. Title graphic misaligned. Doesn't load levels | [#58](../issues/58), more investigation needed |
 
 
 ## Crashes
