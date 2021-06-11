@@ -6,6 +6,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | line 39 seems to use `if ... do` instead of `if ... then` |  needs more investigation |
 | SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator. Probably need fix in z8lua. also needs mouse support ([#27](../issues/27)) | needs more investigation |
 | Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | no lua- appears to be working as of v0.0.2.5 | fixed as of v0.0.2.5 |
+| Picross-8 | [BBS](https://www.lexaloffle.com/bbs/?pid=23106#p) | lua error reported | needs more investigation |
 
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
@@ -17,6 +18,8 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Katamari Christmassy | [BBS](https://www.lexaloffle.com/bbs/?pid=71186#p) | character doesn't move as expected. spins wildly. caused by no frame rate from stat | fixed as of v0.0.2.6 |
 | PICO ARCADE | [BBS](https://www.lexaloffle.com/bbs/?pid=72470#p) | Doesn't load other games | [#58](../issues/58) |
 | PICOWARE | [BBS](https://www.lexaloffle.com/bbs/?pid=65884#p) | Doesn't load other games | [#58](../issues/58) |
+| Peral| [BBS](https://www.lexaloffle.com/bbs/?pid=92885#p)| needs load() call to work | [#58](../issues/58) |
+| Pico Night Punkin| [BBS](https://www.lexaloffle.com/bbs/?pid=91361#p)| needs load() call to work | [#58](../issues/58) |
 | Pinballvania | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | level doesn't generate, can't continue, screen flicker. caused by missing stat | fixed as of v0.0.2.6 |
 | Soulbound | [BBS](https://www.lexaloffle.com/bbs/?pid=63353#p) | difficult to read dialogues- bugs with print color- fixed in next release | fixed as of v0.0.2.6 |
 | Storming The Grandmothership | [BBS](https://www.lexaloffle.com/bbs/?pid=89237#p) | visual glitches in intro. no progress after. caused by infinite loop in oval draw | fixed as of v0.0.2.6 |
@@ -27,6 +30,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Tomato Worm | [BBS](https://www.lexaloffle.com/bbs/?pid=55292#p) | should be 64x64 not 128x128. Needs rendering modes | Fixed as of v0.0.2.8 |
 | Virtua Racing | [itch.io](https://freds72.itch.io/virtua-racing) | Doesn't load tracks. possibly other issues after? | [#58](../issues/58) |
 | Poom | [itch.io](https://freds72.itch.io/poom) | Needs #include support. Title graphic misaligned. Doesn't load levels | [#58](../issues/58), more investigation needed |
+| Pic-o-Beat | [BBS](https://www.lexaloffle.com/bbs/?pid=89423#p) | Timeline doesn't show commands | needs more investigation |
 
 
 ## Crashes
