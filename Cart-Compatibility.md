@@ -29,7 +29,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | The Invincible Run-Gun-Bot | [BBS](https://www.lexaloffle.com/bbs/?tid=30814) | should be 64x64 not 128x128. Needs rendering modes. Pause menu also doesn't work as expected | [#49](../issues/49) |
 | Tomato Worm | [BBS](https://www.lexaloffle.com/bbs/?pid=55292#p) | should be 64x64 not 128x128. Needs rendering modes | Fixed as of v0.0.2.8 |
 | Virtua Racing | [itch.io](https://freds72.itch.io/virtua-racing) | Doesn't load tracks. possibly other issues after? | [#58](../issues/58) |
-| Poom | [itch.io](https://freds72.itch.io/poom) | Needs #include support. Title graphic misaligned. Doesn't load levels | [#58](../issues/58), more investigation needed |
+| Poom | [itch.io](https://freds72.itch.io/poom) | Needs #include support. Title graphic misaligned (not all chars in text carts decoded correctly). Doesn't load levels (load) | [#58](../issues/58), more investigation needed |
 | Pic-o-Beat | [BBS](https://www.lexaloffle.com/bbs/?pid=89423#p) | title screen text not correct, timeline doesn't show commands | [#79](../issues/79), needs more investigation |
 
 
