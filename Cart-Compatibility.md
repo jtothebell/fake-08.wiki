@@ -4,7 +4,7 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | CartTitle | BBS Link | Problem Description | Issue Link |
 | --- | --- | --- | --- |
 | 3D Racing Game WIP | [BBS](https://www.lexaloffle.com/bbs/?pid=16351#p) | line 39 seems to use `if ... do` instead of `if ... then` |  needs more investigation |
-| SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator. Probably need fix in z8lua. also needs mouse support ([#27](../issues/27)) | needs more investigation |
+| SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator being used on a new local variable with the same name as a parameter in the function. I'm not familiar enough with the lexer/parser work in z8lua to know how to fix this, other than to do compound operators with a pre-processor the way pico 8 does  | needs more investigation |
 | Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | no lua- appears to be working as of v0.0.2.5 | fixed as of v0.0.2.5 |
 | Picross-8 | [BBS](https://www.lexaloffle.com/bbs/?pid=23106#p) | lua error reported. uses `if ... do` instead of `if ... then` | needs more investigation |
 
