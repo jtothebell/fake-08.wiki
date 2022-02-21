@@ -7,6 +7,8 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | SlipWays | [BBS](https://www.lexaloffle.com/bbs/?pid=50626#p) | line 320, appears to be problem with `-=` compound operator being used on a new local variable with the same name as a parameter in the function. I'm not familiar enough with the lexer/parser work in z8lua to know how to fix this, other than to do compound operators with a pre-processor the way pico 8 does  | needs more investigation |
 | Chimera's Garden | [BBS](https://www.lexaloffle.com/bbs/?tid=27877) | no lua- appears to be working as of v0.0.2.5 | fixed as of v0.0.2.5 |
 | Picross-8 | [BBS](https://www.lexaloffle.com/bbs/?pid=23106#p) | lua error reported. uses `if ... do` instead of `if ... then` | needs more investigation |
+| Birds with guns| [BBS](https://www.lexaloffle.com/bbs/?pid=100000#p) | lua error reported. uses a non-standard multiline comment in `init_player` around line 423. Lua shouldn't actually allow nested `[[]]` inside a multiline comment. Unsure of best fix. Probably adding a preprocessor | needs more investigation |
+
 
 ## General Bugs
 | CartTitle | BBS Link | Problem Description | Issue Link |
