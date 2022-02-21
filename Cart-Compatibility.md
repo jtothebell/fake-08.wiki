@@ -25,6 +25,8 @@ This is not meant to be a comprehensive list of carts. It is a gathering place f
 | Pic-o-Beat | [BBS](https://www.lexaloffle.com/bbs/?pid=89423#p) | title screen text not correct | [#79](../issues/79), may need more investigation |
 | Scrap Boy | [BBS](https://www.lexaloffle.com/bbs/?pid=77443#p) | Not crashing any more, but still has minor graphical issues | needs more investigation |
 | Masters of the Universe | [BBS](https://www.lexaloffle.com/bbs/?pid=81037#p) | crash and main visual issues fixed as of v0.0.2.7. Still has some minor transparency bugs | needs more investigation |
+| Star Jump | [BBS](https://www.lexaloffle.com/bbs/?pid=88554#p) | no wobble by default, custom pause menu options don't work (crash) | needs more investigation |
+| Terra | [BBS](https://www.lexaloffle.com/bbs/?tid=44606) | crashes calling stat(120) (fix pending)- world not generated correctly | needs more investigation |
 | --- | --- | --- | --- |
 | Desert Lead 3D | [BBS](https://www.lexaloffle.com/bbs/?pid=43451) | buttons don't work. Needs mouse support | Fixed as of v0.0.2.7 |
 | Explorers | [BBS](https://www.lexaloffle.com/bbs/?pid=82024#p) | black screen- appears to be working as of v0.0.2.5 | Fixed as of v0.0.2.5 |
